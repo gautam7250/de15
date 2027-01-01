@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Copy",
+    "city": "Berlin",
+    "errors": [
+      "duplicate id"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "",
+    "city": "Berlin",
+    "errors": [
+      "missing name"
+    ]
+  },
+  {
+    "id": null,
+    "name": "Test",
+    "city": "Munich",
+    "errors": [
+      "missing id"
+    ]
+  }
+]
