@@ -1,0 +1,4 @@
+[
+  "b.csv: bad row {'id': '3', 'amount': 'abc'}",
+  "c.csv: missing columns"
+]
